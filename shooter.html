@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My game - Space shooter</title>
+  <link rel="stylesheet" href="shooter.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="gameWrapper">
+    <canvas id="gameCanvas" tabindex="0"></canvas>
+  </div>
+
+  <div id="info">
+    <h3>🎮 How to Play</h3>
+    <p>🅰️ A — Move Left</p>
+    <p>🅳 D — Move Right</p>
+    <p>🔫 Space — Shoot</p>
+    <p>🖱️ Left Click — Shoot</p>
+
+    <hr>
+
+    <h3>👾 Enemies</h3>
+    <p>🟢 Weak<br>❤️ HP: 20<br>⭐ Score: +1<br>💀 Penalty: -40</p>
+    <p>🟠 Medium<br>❤️ HP: 50<br>⭐ Score: +5<br>💀 Penalty: -80</p>
+    <p>🔴 Strong<br>❤️ HP: 100<br>⭐ Score: +10<br>💀 Penalty: -150</p>
+
+    <hr>
+
+    <h3>🔫 Bullet</h3>
+    <p>💥 Damage: 10 per hit</p>
+  </div>
+
+  <script src="shooter.js"></script>
+</body>
+</html>

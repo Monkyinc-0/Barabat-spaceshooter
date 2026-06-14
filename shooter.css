@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: hwb(0 2% 98%);
+}
+
+#gameWrapper {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+   line-height: 0;
+}
+
+#info {
+  position: fixed;
+  left: calc(50% + 255px);
+  top: 0;
+  width: 200px;
+  padding: 12px;
+  background: #1a1a1a;
+  border: 2px solid #cc0000;
+  color: #d4d4d4;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-y: auto;
+  max-height: 100vh;
+  box-sizing: border-box;
+}
+
+#info h3 {
+  color: #ffd700;
+  font-size: 13px;
+  margin: 8px 0 5px 0;
+  font-family: 'Courier New', monospace;
+}
+
+#info p {
+  margin: 4px 0;
+}
+
+#info hr {
+  border-color: #cc0000;
+  margin: 10px 0;
+}
+
+canvas {
+  background: black;
+  border-left: 2px solid rgb(255, 3, 3);
+  border-right: 2px solid rgb(255, 3, 3);
+  display: block;
+}
